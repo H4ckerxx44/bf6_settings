@@ -77,7 +77,7 @@ GstRender.EffectsQuality 0
 GstRender.Enlighten 1
 GstRender.FieldOfViewScaleADS 0
 GstRender.FieldOfViewScaleHip 1
-GstRender.FieldOfViewVertical 68.000000
+GstRender.FieldOfViewVertical 78.000000
 GstRender.FieldOfViewVerticalVehicle 53.000000
 GstRender.FilmGrain 0
 GstRender.FixedResolutionScale 85.000000
@@ -227,7 +227,7 @@ GstKeyBinding.default.ConceptMenuSocial.1.button 15
 GstKeyBinding.default.ConceptMenuSocial.1.negate 0
 GstKeyBinding.default.ConceptMenuSocial.1.type 1
 GstKeyBinding.default.ConceptPartyChat.0.axis 0
-GstKeyBinding.default.ConceptPartyChat.0.button 25
+GstKeyBinding.default.ConceptPartyChat.0.button 255
 GstKeyBinding.default.ConceptPartyChat.0.negate 0
 GstKeyBinding.default.ConceptPartyChat.0.type 2
 GstKeyBinding.default.ConceptPingClear.0.axis 0
@@ -239,7 +239,7 @@ GstKeyBinding.default.ConceptPingClear.1.button 17
 GstKeyBinding.default.ConceptPingClear.1.negate 0
 GstKeyBinding.default.ConceptPingClear.1.type 1
 GstKeyBinding.default.ConceptPingInput.0.axis 0
-GstKeyBinding.default.ConceptPingInput.0.button 16
+GstKeyBinding.default.ConceptPingInput.0.button 211
 GstKeyBinding.default.ConceptPingInput.0.negate 0
 GstKeyBinding.default.ConceptPingInput.0.type 2
 GstKeyBinding.default.ConceptPingInput.1.axis 56
@@ -251,7 +251,7 @@ GstKeyBinding.default.ConceptPingInput.2.button 16
 GstKeyBinding.default.ConceptPingInput.2.negate 0
 GstKeyBinding.default.ConceptPingInput.2.type 1
 GstKeyBinding.default.ConceptSayAllChat.0.axis 0
-GstKeyBinding.default.ConceptSayAllChat.0.button 36
+GstKeyBinding.default.ConceptSayAllChat.0.button 255
 GstKeyBinding.default.ConceptSayAllChat.0.negate 0
 GstKeyBinding.default.ConceptSayAllChat.0.type 2
 GstKeyBinding.default.ConceptScoreboard.0.axis 0
@@ -259,7 +259,7 @@ GstKeyBinding.default.ConceptScoreboard.0.button 15
 GstKeyBinding.default.ConceptScoreboard.0.negate 0
 GstKeyBinding.default.ConceptScoreboard.0.type 2
 GstKeyBinding.default.ConceptSquadChat.0.axis 0
-GstKeyBinding.default.ConceptSquadChat.0.button 38
+GstKeyBinding.default.ConceptSquadChat.0.button 255
 GstKeyBinding.default.ConceptSquadChat.0.negate 0
 GstKeyBinding.default.ConceptSquadChat.0.type 2
 GstKeyBinding.default.ConceptSquadVoice.0.axis 0
@@ -267,7 +267,7 @@ GstKeyBinding.default.ConceptSquadVoice.0.button 221
 GstKeyBinding.default.ConceptSquadVoice.0.negate 0
 GstKeyBinding.default.ConceptSquadVoice.0.type 2
 GstKeyBinding.default.ConceptTeamChat.0.axis 0
-GstKeyBinding.default.ConceptTeamChat.0.button 37
+GstKeyBinding.default.ConceptTeamChat.0.button 255
 GstKeyBinding.default.ConceptTeamChat.0.negate 0
 GstKeyBinding.default.ConceptTeamChat.0.type 2
 GstKeyBinding.default.ConceptToggleChat.0.axis 0
@@ -535,7 +535,7 @@ GstKeyBinding.infantry.ConceptAbilitySpecial1.1.button 60
 GstKeyBinding.infantry.ConceptAbilitySpecial1.1.negate 0
 GstKeyBinding.infantry.ConceptAbilitySpecial1.1.type 1
 GstKeyBinding.infantry.ConceptAbilitySpecial2.0.axis 0
-GstKeyBinding.infantry.ConceptAbilitySpecial2.0.button 255
+GstKeyBinding.infantry.ConceptAbilitySpecial2.0.button 199
 GstKeyBinding.infantry.ConceptAbilitySpecial2.0.negate 0
 GstKeyBinding.infantry.ConceptAbilitySpecial2.0.type 2
 GstKeyBinding.infantry.ConceptAbilitySpecial3.0.axis 56
