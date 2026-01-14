@@ -41,7 +41,7 @@ GstAudio.VoipOn 1
 GstAudio.VoipOutputDevice 
 GstAudio.VoipPosMode 1
 GstAudio.VoipVolumeReductionAmount 0.500000
-GstAudio.Volume 0.350000
+GstAudio.Volume 0.360000
 GstAudio.Volume_Controller_Speaker 1.000000
 GstAudio.Volume_Music 0.870000
 GstAudio.Volume_MusicInMenus 0.000000
