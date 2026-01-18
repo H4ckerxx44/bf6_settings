@@ -527,7 +527,7 @@ GstKeyBinding.infantry.ConceptAbilityRightCombo.1.button 45
 GstKeyBinding.infantry.ConceptAbilityRightCombo.1.negate 0
 GstKeyBinding.infantry.ConceptAbilityRightCombo.1.type 2
 GstKeyBinding.infantry.ConceptAbilitySpecial1.0.axis 0
-GstKeyBinding.infantry.ConceptAbilitySpecial1.0.button 7
+GstKeyBinding.infantry.ConceptAbilitySpecial1.0.button 77
 GstKeyBinding.infantry.ConceptAbilitySpecial1.0.negate 0
 GstKeyBinding.infantry.ConceptAbilitySpecial1.0.type 2
 GstKeyBinding.infantry.ConceptAbilitySpecial1.1.axis 56
@@ -654,6 +654,10 @@ GstKeyBinding.infantry.ConceptGraniteInsertionSplitDeployUnfollow.1.axis 56
 GstKeyBinding.infantry.ConceptGraniteInsertionSplitDeployUnfollow.1.button 5
 GstKeyBinding.infantry.ConceptGraniteInsertionSplitDeployUnfollow.1.negate 0
 GstKeyBinding.infantry.ConceptGraniteInsertionSplitDeployUnfollow.1.type 1
+GstKeyBinding.infantry.ConceptGraniteQuickUpgrade.0.axis 0
+GstKeyBinding.infantry.ConceptGraniteQuickUpgrade.0.button 77
+GstKeyBinding.infantry.ConceptGraniteQuickUpgrade.0.negate 0
+GstKeyBinding.infantry.ConceptGraniteQuickUpgrade.0.type 2
 GstKeyBinding.infantry.ConceptGraniteScoreboardMenu.0.axis 0
 GstKeyBinding.infantry.ConceptGraniteScoreboardMenu.0.button 15
 GstKeyBinding.infantry.ConceptGraniteScoreboardMenu.0.negate 0
