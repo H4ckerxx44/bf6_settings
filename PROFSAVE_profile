@@ -12,7 +12,7 @@ GstAudio.MenuNarration 0
 GstAudio.MicrophoneVolume 0.500000
 GstAudio.MyTeamSpeaksMyLanguage 0
 GstAudio.OpenMicThreshold 0.000000
-GstAudio.OptionVOIPLowerGameAudio 0.250000
+GstAudio.OptionVOIPLowerGameAudio 0.400000
 GstAudio.OptionVoipExternalOutputEnabled 0
 GstAudio.PlaySoundInBackground_OnOff 1
 GstAudio.RadioStation 0
@@ -35,11 +35,11 @@ GstAudio.VOLanguage 0
 GstAudio.VOSubtitles 1
 GstAudio.VoipAutoLevel 0
 GstAudio.VoipChannel 1
-GstAudio.VoipInputDevice 
+GstAudio.VoipInputDevice {0.0.1.00000000}.{d267fb1e-17ba-40df-ac9b-06bf6a3e8107}
 GstAudio.VoipMode 2
 GstAudio.VoipOn 1
 GstAudio.VoipOutputDevice 
-GstAudio.VoipPosMode 1
+GstAudio.VoipPosMode 2
 GstAudio.VoipVolumeReductionAmount 0.500000
 GstAudio.Volume 0.360000
 GstAudio.Volume_Controller_Speaker 1.000000
